@@ -1,0 +1,29 @@
+[
+  {
+    "doctype": "Custom Field",
+    "name": "Customer-custom_location_input",
+    "dt": "Customer",
+    "module": "Customer Location Tools",
+    "fieldname": "custom_location_input",
+    "label": "Location Input (Link / Plus Code / Lat,Lon)",
+    "fieldtype": "Data",
+    "insert_after": "custom__longitude",
+    "description": "Paste Google Maps link or coordinates (lat,lng). For Plus Code, include city name (example: 7G9W4V+7Q Riyadh).",
+    "reqd": 0,
+    "hidden": 0,
+    "read_only": 0
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Customer-custom_resolve_location_input",
+    "dt": "Customer",
+    "module": "Customer Location Tools",
+    "fieldname": "custom_resolve_location_input",
+    "label": "Resolve Location & Update Address",
+    "fieldtype": "Button",
+    "insert_after": "custom_location_input",
+    "reqd": 0,
+    "hidden": 0,
+    "read_only": 0
+  }
+]
