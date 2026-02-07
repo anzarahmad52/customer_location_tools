@@ -139,7 +139,13 @@ doctype_js = {
 # Document Events
 # ---------------
 # Hook on document methods and events
-
+# ✅ Auto-create Billing Address when Customer is saved and has coordinates
+doc_events = {
+    "Customer": {
+        "after_insert": "customer_location_tools.doc_events.customer.sync_customer_primary_address",
+        "on_update": "customer_location_tools.doc_events.customer.sync_customer_primary_address",
+    }
+}
 # doc_events = {
 # 	"*": {
 # 		"on_update": "method",
